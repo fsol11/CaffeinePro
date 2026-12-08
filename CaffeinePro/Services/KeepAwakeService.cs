@@ -372,6 +372,16 @@ public sealed class KeepAwakeService : INotifyPropertyChanged
     /// <param name="elapsedEventArgs"></param>
     private void TimerFunction(object? sender, ElapsedEventArgs elapsedEventArgs)
     {
+        // The end date texts ("Tomorrow") are relative to today, so they go stale once midnight passes.
+        if (Routines.GetDateTimeString(_awakeness.EndDateTime) != _awakeness.EndDateTimeText)
+        {
+            RunOnUiThread(() =>
+            {
+                Awakeness.UpdateTexts();
+                UpdateStatusText();
+            });
+        }
+
         UpdateIsTemporarilyInactive();
 
         if (IsTemporarilyInactive)
