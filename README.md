@@ -129,7 +129,9 @@ identity. If it is ever committed, rotate it in Partner Center. When `.env` is a
 falls back to real environment variables, which is what a CI runner would supply.
 
 To confirm the credentials work without creating anything, run `scripts\submit-store.ps1 -CheckOnly`.
-It authenticates, reports the product's pending and last-published submissions, and stops.
+It authenticates, reports the product's pending and last-published submissions, and stops. Pass
+`-PublishToAllImmediately` with `-Commit` to publish as soon as certification succeeds and disable
+gradual rollout for that submission.
 
 ### Rating prompt
 

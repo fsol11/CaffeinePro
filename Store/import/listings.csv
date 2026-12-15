@@ -101,57 +101,27 @@ Description,2,Text,,"Keeps your PC awake and your status ""available"" in Teams,
 · Temas claro e escuro que acompanham o Windows
 · Controle por linha de comando para scripts e atalhos
 · Sem anúncios, sem conta, sem rastreamento, sem acesso à rede"
-ReleaseNotes,3,Text,,"Version 3.3 makes the menus fit small screens and tidies the time picker.
+ReleaseNotes,3,Text,,"Version 3.4 fixes the end time text after midnight.
 
-- On short or small displays, the tray menu and the time picker now scroll instead of running off the screen, so every option stays within reach.
-- Tidier time picker: wider ""Until"" numbers and centered menu entries.
-- ""Inactive on Battery"" is now a toggle switch.
-- Caffeine Pro may occasionally ask how it is working for you, and the About window has a ""Rate in Microsoft Store"" link.","La version 3.3 adapte les menus aux petits écrans et soigne le sélecteur d'heure.
+- When a session ends tomorrow and midnight passes, the menu and tooltip no longer keep saying ""Tomorrow"". The end time text now updates on its own.","La version 3.4 corrige le texte de l'heure de fin après minuit.
 
-- Sur les écrans courts ou petits, le menu de la zone de notification et le sélecteur d'heure défilent au lieu de sortir de l'écran : toutes les options restent accessibles.
-- Sélecteur d'heure plus soigné : chiffres « Jusqu'à » plus larges et entrées de menu centrées.
-- « Inactif sur batterie » est désormais un interrupteur.
-- Caffeine Pro peut de temps en temps vous demander votre avis, et la fenêtre À propos propose un lien « Noter dans le Microsoft Store ».","La versión 3.3 adapta los menús a pantallas pequeñas y pule el selector de hora.
+- Quand une session se termine demain et que minuit passe, le menu et l'info-bulle n'affichent plus « Demain ». Le texte de l'heure de fin se met désormais à jour tout seul.","La versión 3.4 corrige el texto de la hora de fin después de medianoche.
 
-- En pantallas bajas o pequeñas, el menú del área de notificación y el selector de hora se desplazan en lugar de salirse de la pantalla, así que todas las opciones quedan al alcance.
-- Selector de hora más pulido: números de «Hasta» más anchos y opciones de menú centradas.
-- «Inactivo con batería» es ahora un interruptor.
-- Caffeine Pro puede preguntarle de vez en cuando qué tal funciona, y la ventana Acerca de incluye un enlace «Valorar en Microsoft Store».","Version 3.3 passt die Menüs an kleine Bildschirme an und räumt die Zeitauswahl auf.
+- Cuando una sesión termina mañana y pasa la medianoche, el menú y la información sobre herramientas ya no siguen mostrando «Mañana». El texto de la hora de fin ahora se actualiza solo.","Version 3.4 korrigiert den Text der Endzeit nach Mitternacht.
 
-- Auf niedrigen oder kleinen Bildschirmen scrollen das Infobereichsmenü und die Zeitauswahl, statt über den Bildschirmrand hinauszuragen – alle Optionen bleiben erreichbar.
-- Aufgeräumtere Zeitauswahl: breitere „Bis“-Zahlen und zentrierte Menüeinträge.
-- „Im Akkubetrieb inaktiv“ ist jetzt ein Umschalter.
-- Caffeine Pro fragt gelegentlich nach Ihrer Meinung, und das Fenster „Info“ enthält einen Link „Im Microsoft Store bewerten“.","A versão 3.3 adapta os menus a ecrãs pequenos e arruma o seletor de hora.
+- Endet eine Sitzung morgen und Mitternacht ist vorbei, zeigen Menü und QuickInfo nicht mehr „Morgen“ an. Der Text der Endzeit aktualisiert sich jetzt von selbst.","A versão 3.4 corrige o texto da hora de fim depois da meia-noite.
 
-- Em ecrãs baixos ou pequenos, o menu da área de notificação e o seletor de hora deslizam em vez de saírem do ecrã, pelo que todas as opções ficam ao alcance.
-- Seletor de hora mais arrumado: números de «Até» mais largos e entradas de menu centradas.
-- «Inativo com bateria» passa a ser um interruptor.
-- O Caffeine Pro pode perguntar ocasionalmente como está a correr, e a janela Acerca de tem uma ligação «Avaliar na Microsoft Store».","バージョン 3.3 では、小さい画面でもメニューが収まるようにし、時刻選択を見やすくしました。
+- Quando uma sessão termina amanhã e passa a meia-noite, o menu e a dica deixam de mostrar «Amanhã». O texto da hora de fim passa a atualizar-se sozinho.","バージョン 3.4 では、午前 0 時を過ぎた後の終了時刻の表示を修正しました。
 
-- 高さの小さい画面では、通知領域のメニューと時刻選択が画面外にはみ出さずスクロールするため、すべての項目を操作できます。
-- 時刻選択を整理しました。「終了時刻」の数字を広くし、メニュー項目を中央揃えにしました。
-- 「バッテリー駆動時は無効」がトグル スイッチになりました。
-- Caffeine Pro がときどき使い心地をお尋ねすることがあります。また、バージョン情報ウィンドウに「Microsoft Store で評価」リンクを追加しました。","版本 3.3 让菜单适配小屏幕，并优化了时间选择器。
+- 終了が明日のセッション中に午前 0 時を過ぎても、メニューやツールチップに「明日」と表示されたままにならなくなりました。終了時刻の表示が自動的に更新されます。","3.4 版修复了午夜过后的结束时间文本。
 
-- 在较矮或较小的屏幕上，通知区域菜单和时间选择器会滚动显示，而不会超出屏幕，所有选项都能够到。
-- 时间选择器更整洁：“直到”数字更宽，菜单项居中显示。
-- “使用电池时不启用”现在是一个切换开关。
-- Caffeine Pro 可能会偶尔询问您的使用体验，“关于”窗口中也新增了“在 Microsoft Store 中评分”链接。","يجعل الإصدار 3.3 القوائم تتسع للشاشات الصغيرة وينظّم أداة اختيار الوقت.
+- 当会话在明天结束且已过午夜时，菜单和工具提示不再一直显示“明天”。结束时间文本现在会自动更新。","يصلح الإصدار 3.4 نص وقت الانتهاء بعد منتصف الليل.
 
-- على الشاشات القصيرة أو الصغيرة، صارت قائمة منطقة الإشعارات وأداة اختيار الوقت قابلتين للتمرير بدل أن تتجاوزا حافة الشاشة، فتبقى كل الخيارات في المتناول.
-- أداة اختيار وقت أكثر ترتيبًا: أرقام «حتى» أعرض وعناصر قائمة في المنتصف.
-- صار خيار «غير نشط أثناء البطارية» مفتاح تبديل.
-- قد يسألك Caffeine Pro أحيانًا عن رأيك فيه، وفي نافذة «حول» رابط «التقييم في Microsoft Store».","نسخه ۳.۳ منوها را با صفحه‌نمایش‌های کوچک سازگار می‌کند و انتخابگر زمان را مرتب‌تر می‌سازد.
+- عندما تنتهي الجلسة غدًا ويمر منتصف الليل، لم تعد القائمة وتلميح الأداة تعرض «غدًا». يتحدّث نص وقت الانتهاء الآن تلقائيًا.","نسخهٔ ۳٫۴ متن زمان پایان را پس از نیمه‌شب درست می‌کند.
 
-- در صفحه‌نمایش‌های کوتاه یا کوچک، منوی ناحیه اعلان و انتخابگر زمان به‌جای بیرون زدن از صفحه پیمایش می‌شوند، بنابراین همه گزینه‌ها در دسترس می‌مانند.
-- انتخابگر زمان مرتب‌تر: اعداد «تا» پهن‌تر و گزینه‌های منو در وسط.
-- «هنگام کار با باتری غیرفعال» اکنون یک کلید روشن/خاموش است.
-- Caffeine Pro ممکن است گاهی نظر شما را بپرسد، و پنجره «درباره» پیوند «امتیاز دادن در Microsoft Store» را دارد.","A versão 3.3 adapta os menus a telas pequenas e organiza o seletor de horário.
+- وقتی جلسه فردا تمام می‌شود و نیمه‌شب می‌گذرد، منو و راهنمای ابزار دیگر «فردا» نشان نمی‌دهند. متن زمان پایان حالا خودش به‌روز می‌شود.","A versão 3.4 corrige o texto do horário de término depois da meia-noite.
 
-- Em telas baixas ou pequenas, o menu da área de notificação e o seletor de horário rolam em vez de sair da tela, então todas as opções ficam ao alcance.
-- Seletor de horário mais organizado: números de ""Até"" mais largos e itens de menu centralizados.
-- ""Inativo com bateria"" agora é um botão de alternância.
-- O Caffeine Pro pode perguntar de vez em quando o que você está achando, e a janela Sobre tem um link ""Avaliar na Microsoft Store""."
+- Quando uma sessão termina amanhã e passa da meia-noite, o menu e a dica de ferramenta não mostram mais ""Amanhã"". O texto do horário de término agora se atualiza sozinho."
 Title,4,Text,,Caffeine Pro,Caffeine Pro,Caffeine Pro,Caffeine Pro,Caffeine Pro,Caffeine Pro,Caffeine Pro,Caffeine Pro,Caffeine Pro,Caffeine Pro
 ShortTitle,5,Text,,,,,,,,,,,
 SortTitle,6,Text,,,,,,,,,,,

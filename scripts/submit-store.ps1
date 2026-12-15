@@ -46,6 +46,10 @@
 .PARAMETER Commit
     Commit the submission, sending it to certification. Omit for a dry run that stops short.
 
+.PARAMETER PublishToAllImmediately
+    Publish automatically as soon as certification succeeds, with gradual package rollout
+    disabled so the update is available to all eligible customers immediately.
+
 .PARAMETER DeletePending
     Delete an existing pending submission instead of aborting. Destructive: whatever was in that
     pending submission is lost.
@@ -97,6 +101,7 @@ param(
 
     [switch] $SkipListing,
     [switch] $Commit,
+    [switch] $PublishToAllImmediately,
     [switch] $DeletePending,
 
     # Authenticate and read the product, then stop. Creates nothing, so it is safe to run
@@ -717,6 +722,28 @@ $pricing = Get-Prop $submission 'pricing'
 if ($null -ne $pricing -and $pricing.PSObject.Properties['priceId'] -and $pricing.priceId -eq 'Base') {
     $pricing.PSObject.Properties.Remove('priceId')
     Write-Note 'Removed the placeholder price tier (product is on Pricing Version 2)'
+}
+
+if ($PublishToAllImmediately) {
+    $submission.targetPublishMode = 'Immediate'
+    $submission.targetPublishDate = $null
+
+    $deliveryOptions = Get-Prop $submission 'packageDeliveryOptions'
+    $packageRollout = if ($null -ne $deliveryOptions) {
+        Get-Prop $deliveryOptions 'packageRollout'
+    }
+    else {
+        $null
+    }
+    if ($null -eq $packageRollout) {
+        throw 'The submission has no package delivery options; refusing to guess about rollout.'
+    }
+
+    $packageRollout.isPackageRollout = $false
+    $packageRollout.packageRolloutPercentage = 0.0
+    $packageRollout.packageRolloutStatus = 'PackageRolloutNotStarted'
+    $packageRollout.fallbackSubmissionId = '0'
+    Write-Note 'Publish mode: Immediate; gradual package rollout disabled'
 }
 
 # Retire whatever the cloned submission carried over, then add this build.
